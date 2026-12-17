@@ -1,0 +1,11 @@
+{
+  "name": "job-progress",
+  "version": "0.1.0",
+  "description": "Shows running background jobs, with a progress bar when Claude knows how far along they are, as a line under the prompt",
+  "author": { "name": "a7ex-turcan", "url": "https://github.com/a7ex-turcan" },
+  "homepage": "https://github.com/a7ex-turcan/job-progress",
+  "repository": "https://github.com/a7ex-turcan/job-progress",
+  "license": "MIT",
+  "keywords": ["progress", "status", "background", "jobs"],
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "job-progress",
+  "owner": { "name": "a7ex-turcan" },
+  "plugins": [
+    {
+      "name": "job-progress",
+      "source": "./",
+      "description": "A progress line under the prompt for Claude's background jobs"
+    }
+  ]
+}
